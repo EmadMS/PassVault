@@ -81,6 +81,6 @@ npm run electron:dev
 
 Secure your digital life locally.
 
-Created by EmadMS
+Created by EmadMS & msyed
 
 </div>
