@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-electron/
+.DS_Store
+vault.enc
+safari-extension/build/
+*.dmg
+*.exe
+*.AppImage
+passvault-extension.zip
